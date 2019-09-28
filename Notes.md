@@ -12,5 +12,7 @@ This is where I keep a log of my musings, good ideas, bad ideas, and concerns.
 
 
 9/27/2019: Been sick, made some progress. My direction was to finish the user model plug in and connect the suggestion api to the user data. I debated between making it a seprate page or a modal. After talking with the team, they made really good arguments for the modal. The "Pride" of my ideas kept me from immediately agreeing. But after building the modal I found that the data should be able to be rapidly changed and a modal on the dashboard is the best method. Taking that to heart I'm thinking of making the suggestion modal also activate from the auto suggestion pic. But, I think this will be too much since there would have to be a tutorial explaining how to access the search param's modal. So I think I'll just keep it connected to the original recipe. Also, a lot of the recipes do not have a cooking time, I could probably use NLP for adding to the type of meal and guessing but that would be a large functionality and require substantial ramp up time.
-    - Part II:
+    - Part II: _search_hits()
 I decided to make the FitAFSite.static.FitAFSite.js.index.js -> _search_hits() to take in all 10 hits in the response from the api because having it only take one at a time will create three functions and place the loop in the api call FUNCTION. this way only creates 2 functions. This one, and a separate one for the general meal search.
+    - Part III: cooktime
+Should I make a default for cooktime for the api results that don't have a cooktime? I decided 'no' because then a lot of the results would be incorrect and the returns from the fastest meals would be wrong more often. I'll have to limit the suggested recipes to those with cooktime included.
